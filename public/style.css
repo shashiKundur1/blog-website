@@ -1,0 +1,110 @@
+:root {
+  --primary-yellow: #ffd700; /* Vibrant Yellow */
+  --primary-black: #111111;
+  --off-white: #f4f4f4;
+  --border-color: #000000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Courier New", Courier, monospace; /* Retro/Brutalist feel */
+}
+
+body {
+  background-color: var(--off-white);
+  color: var(--primary-black);
+}
+
+/* --- Header --- */
+header {
+  background-color: var(--primary-yellow);
+  border-bottom: 4px solid var(--primary-black);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--primary-black);
+  font-weight: bold;
+  margin-left: 20px;
+  border: 2px solid transparent;
+  padding: 5px 10px;
+}
+
+nav a:hover {
+  border: 2px solid var(--primary-black);
+  background: white;
+  box-shadow: 4px 4px 0 var(--primary-black);
+}
+
+/* --- Layout --- */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* --- Buttons --- */
+.btn-main {
+  background-color: var(--primary-black);
+  color: var(--primary-yellow);
+  padding: 10px 20px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  border: 2px solid var(--primary-black);
+  transition: all 0.1s;
+}
+
+.btn-main:hover {
+  background-color: white;
+  color: var(--primary-black);
+  box-shadow: 5px 5px 0 var(--primary-black);
+  transform: translate(-2px, -2px);
+}
+
+/* Hero Section */
+.hero {
+  background-color: var(--primary-black);
+  color: var(--primary-yellow);
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 4px solid var(--primary-yellow);
+  margin-bottom: 40px;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: white;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.category-tag {
+  background: var(--primary-yellow);
+  color: black;
+  padding: 2px 8px;
+  font-weight: bold;
+  font-size: 0.8rem;
+  border: 1px solid black;
+  margin-right: 10px;
+  text-transform: uppercase;
+}

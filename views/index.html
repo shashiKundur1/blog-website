@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Yellow Blog</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>The Yellow Blog</h1>
+      <nav id="nav-menu"></nav>
+    </header>
+
+    <div class="hero">
+      <h2>Read. Think. Create.</h2>
+      <p>A brutalist space for raw thoughts and yellow highlights.</p>
+    </div>
+
+    <div class="container">
+      <div style="margin-bottom: 20px; text-align: right">
+        <label style="font-weight: bold">Filter by Category:</label>
+        <select
+          id="category-filter"
+          style="border: 2px solid black; padding: 5px"
+        >
+          <option value="All">All</option>
+          <option value="Tech">Tech</option>
+          <option value="Lifestyle">Lifestyle</option>
+          <option value="Random">Random</option>
+        </select>
+      </div>
+
+      <div id="blog-list"></div>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

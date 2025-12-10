@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Post - The Yellow Blog</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Edit Post</h1>
+      <nav>
+        <a href="/">Home</a>
+      </nav>
+    </header>
+
+    <div class="container">
+      <div
+        style="
+          border: 3px solid black;
+          padding: 30px;
+          background: white;
+          box-shadow: 10px 10px 0 black;
+        "
+      >
+        <form id="edit-form">
+          <div style="margin-bottom: 20px">
+            <label style="display: block; font-weight: bold; margin-bottom: 5px"
+              >Title</label
+            >
+            <input
+              type="text"
+              id="title"
+              required
+              style="
+                width: 100%;
+                padding: 10px;
+                border: 2px solid black;
+                background: #f4f4f4;
+                font-family: inherit;
+              "
+            />
+          </div>
+
+          <div style="margin-bottom: 20px">
+            <label style="display: block; font-weight: bold; margin-bottom: 5px"
+              >Image URL</label
+            >
+            <input
+              type="text"
+              id="image_url"
+              style="
+                width: 100%;
+                padding: 10px;
+                border: 2px solid black;
+                background: #f4f4f4;
+                font-family: inherit;
+              "
+            />
+          </div>
+
+          <div style="margin-bottom: 20px">
+            <label style="display: block; font-weight: bold; margin-bottom: 5px"
+              >Category</label
+            >
+            <select
+              id="category"
+              style="
+                width: 100%;
+                padding: 10px;
+                border: 2px solid black;
+                background: #f4f4f4;
+              "
+            >
+              <option value="Tech">Tech</option>
+              <option value="Lifestyle">Lifestyle</option>
+              <option value="Random">Random</option>
+            </select>
+          </div>
+
+          <div style="margin-bottom: 20px">
+            <label style="display: block; font-weight: bold; margin-bottom: 5px"
+              >Content</label
+            >
+            <textarea
+              id="content"
+              rows="8"
+              required
+              style="
+                width: 100%;
+                padding: 10px;
+                border: 2px solid black;
+                background: #f4f4f4;
+                font-family: inherit;
+              "
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="btn-main"
+            style="width: 100%; font-size: 1.1rem"
+          >
+            UPDATE POST
+          </button>
+        </form>
+      </div>
+    </div>
+    <script src="/edit_script.js"></script>
+  </body>
+</html>
