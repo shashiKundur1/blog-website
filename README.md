@@ -43,7 +43,7 @@ Follow these steps to get the project running on your local machine.
 Open your terminal (Mac) or Command Prompt (Windows) and run:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/blog-app.git
+git clone https://github.com/shashiKundur1/blog-website
 cd blog-app
 ```
 
